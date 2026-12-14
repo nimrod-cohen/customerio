@@ -5,7 +5,7 @@
 
 class EventTracking {
 
-  const C_API_URL = 'https://query.bursa4u.com/event';
+  const C_API_URL = 'https://events.on-grow.com/event';
   const C_SESSION_KEY = 'tracked_visit';
 
   private static function log($message) {
